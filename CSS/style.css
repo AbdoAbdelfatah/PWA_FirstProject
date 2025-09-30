@@ -1,0 +1,98 @@
+body {
+    background-color: rgb(18, 132, 255);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    justify-content: center;
+    text-align: center;
+}
+
+header {
+    margin-left: 200px;
+    margin-right: 200px;
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #eb5713;
+    color: rgb(0, 0, 0);
+    border-radius: 10px;
+}
+ 
+.install-btn {
+    background-color: #666;
+    color: white;
+    border: none;
+    margin-left: 42%;
+    margin-bottom: 10px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.install-btn:hover {
+    background-color: rgb(0, 0, 0);
+}
+
+.nav-link {
+     
+    background-color: #eb5713;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 5px;
+    margin-left: 5%;
+    font-weight: bold;
+    text-align: center;
+    min-width: 150px;
+}
+
+.nav-link:hover {
+    background-color: #000000;
+}
+
+.status {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    border: 2px solid #eb5713;
+}
+
+.error-page {
+    text-align: center;
+    justify-content: center; 
+    padding: 40px;
+    border-radius: 15px;
+    margin: 50px auto;
+    max-width: 600px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.nav-link{
+    background-color: #666;
+    display: inline-block;
+}
+.error-page h1 {
+    color: #fc0000;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.error-page p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.home-link {
+    background-color: #000000;
+    color: white;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: bold;
+    display: inline-block;
+}
+
+ 
